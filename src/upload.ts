@@ -1,4 +1,4 @@
-const REPO = 'kunnalsinghm/ipod';
+const REPO = 'kunnalsinghm/viviPOD';
 
 /** Saves one song into the GitHub repo. Returns 'ok', 'token' (bad token) or a short problem text. */
 export async function uploadSong(file: File, token: string): Promise<string> {
