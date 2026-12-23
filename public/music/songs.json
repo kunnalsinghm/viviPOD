@@ -1,1 +1,58 @@
-[]
+[
+ {
+  "id": "public/music/Alfaaz - Hamza Malik.mp3",
+  "title": "Hamza Malik",
+  "artist": "Alfaaz",
+  "album": "Unknown Album",
+  "url": "/music/Alfaaz%20-%20Hamza%20Malik.mp3"
+ },
+ {
+  "id": "public/music/Bairan - Banjaare - Silver Strings Music.mp3",
+  "title": "Banjaare - Silver Strings Music",
+  "artist": "Bairan",
+  "album": "Unknown Album",
+  "url": "/music/Bairan%20-%20Banjaare%20-%20Silver%20Strings%20Music.mp3"
+ },
+ {
+  "id": "public/music/I Met Her Again(KoshalWorld.Com).mp3",
+  "title": "I Met Her Again(KoshalWorld.Com)",
+  "artist": "Unknown Artist",
+  "album": "Unknown Album",
+  "url": "/music/I%20Met%20Her%20Again(KoshalWorld.Com).mp3"
+ },
+ {
+  "id": "public/music/Justin Bieber - DAISIES (Audio) - JustinBieberVEVO.mp3",
+  "title": "DAISIES (Audio) - JustinBieberVEVO",
+  "artist": "Justin Bieber",
+  "album": "Unknown Album",
+  "url": "/music/Justin%20Bieber%20-%20DAISIES%20(Audio)%20-%20JustinBieberVEVO.mp3"
+ },
+ {
+  "id": "public/music/Khat ❤️  Navjot Ahuja  A Beautiful Love Song  Soulful & Romantic Melody  Luvora Music - Luvora_Music_Official.mp3",
+  "title": "Luvora_Music_Official",
+  "artist": "Khat ❤️  Navjot Ahuja  A Beautiful Love Song  Soulful & Romantic Melody  Luvora Music",
+  "album": "Unknown Album",
+  "url": "/music/Khat%20%E2%9D%A4%EF%B8%8F%20%20Navjot%20Ahuja%20%20A%20Beautiful%20Love%20Song%20%20Soulful%20&%20Romantic%20Melody%20%20Luvora%20Music%20-%20Luvora_Music_Official.mp3"
+ },
+ {
+  "id": "public/music/kivora_background_track.mp3",
+  "title": "kivora_background_track",
+  "artist": "Unknown Artist",
+  "album": "Unknown Album",
+  "url": "/music/kivora_background_track.mp3"
+ },
+ {
+  "id": "public/music/Maan Panu - I Met Her Again (Official Music Video) - Maan Panu.mp3",
+  "title": "I Met Her Again (Official Music Video) - Maan Panu",
+  "artist": "Maan Panu",
+  "album": "Unknown Album",
+  "url": "/music/Maan%20Panu%20-%20I%20Met%20Her%20Again%20(Official%20Music%20Video)%20-%20Maan%20Panu.mp3"
+ },
+ {
+  "id": "public/music/The Smiths - There Is A Light That Never Goes Out (Official Audio) - The Smiths (128k).mp3",
+  "title": "There Is A Light That Never Goes Out (Official Audio) - The Smiths (128k)",
+  "artist": "The Smiths",
+  "album": "Unknown Album",
+  "url": "/music/The%20Smiths%20-%20There%20Is%20A%20Light%20That%20Never%20Goes%20Out%20(Official%20Audio)%20-%20The%20Smiths%20(128k).mp3"
+ }
+]
